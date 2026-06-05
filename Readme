@@ -1,0 +1,38 @@
+# Hangman Game
+
+This is a simple hangman game made using Python.
+I made this as Task 1 of my CodeAlpha Python internship.
+
+## How it works
+The computer picks a random word and you have to guess
+it letter by letter. You only have 6 wrong guesses!
+
+## How to run
+1. Make sure Python is installed on your computer
+2. Download the file
+3. Open terminal and run:
+   python hangman.py
+
+## Example
+welcome to hangman game!!
+
+Word: _ _ _ _ _ _
+Wrong guesses: 0 out of 6
+no letters guessed yet
+
+guess a letter: p
+correct!!
+
+Word: p _ _ _ _ _
+Wrong guesses: 0 out of 6
+
+## What I learned
+- random module
+- while loop
+- if-else conditions
+- lists
+- strings and functions
+
+## Author
+Harshita Singh
+CodeAlpha Python Programming Intern
